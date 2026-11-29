@@ -35,10 +35,6 @@ La mayoría de las personas no sabe exactamente qué objetos tiene ni dónde est
 4. Usa el **módulo Reciclador** para clasificar objetos en desuso con acciones ecológicas
 5. Consulta el **dashboard** para ver estadísticas de su inventario en tiempo real
 
-### Inspiración del nombre
-
-*OrdenaMente* es el santo patrono popular asociado a "alejar" lo que no se necesita. El nombre refleja la filosofía de la app: ayudarte a decidir qué conservar, qué organizar y qué dejar ir de forma responsable.
-
 ---
 
 ## ✨ Características Principales
@@ -209,7 +205,7 @@ El tema en `src/theme/` define:
 ## 📁 Estructura de Carpetas
 
 ```
-san-alejo/
+OrdenaMente/
 ├── assets/                        # Recursos estáticos
 │   ├── icon.png                   # Ícono de la app
 │   ├── splash-icon.png            # Splash screen
@@ -340,8 +336,8 @@ Descarga la app **Expo Go** desde Google Play Store en tu teléfono Android. Est
 
 **Paso 1 — Clonar o descargar el repositorio**
 ```bash
-git clone <url-del-repositorio>
-cd san-alejo
+git clone (https://github.com/JuanDNeira/OrdenaMente)
+cd OrdenaMente
 ```
 
 **Paso 2 — Instalar dependencias**
